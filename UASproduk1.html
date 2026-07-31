@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UAS KATI - DU PET CARE</title>
+	
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #F4F6F9;
+            color: #333;
+        }
+
+        .container {
+            width: 1000px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .marquee-banner {
+            background-color: #2C3E50;
+            color: #E74C3C;
+            padding: 8px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        header {
+            background-color: #2C3E50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        header h1 {
+            font-size: 26px;
+            margin-bottom: 4px;
+        }
+
+        header p {
+            font-size: 12px;
+            color: #BDC3C7;
+            font-style: italic;
+        }
+
+        nav {
+            background-color: #34495E;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 6px 12px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover, nav a.active {
+            background-color: #F1C40F;
+            color: #2C3E50;
+        }
+
+        .main-layout {
+            display: grid;
+            grid-template-columns: 200px 1fr 200px;
+            gap: 15px;
+            padding: 15px;
+        }
+
+        .sidebar {
+            background-color: #F8F9F9;
+            padding: 12px;
+            border: 1px solid #ECF0F1;
+            border-radius: 6px;
+        }
+
+        .sidebar h3 {
+            font-size: 14px;
+            color: #2C3E50;
+            border-bottom: 2px solid #2C3E50;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+
+        .sidebar ul {
+            list-style-type: square;
+            padding-left: 20px;
+            font-size: 13px;
+        }
+
+        .sidebar ul li {
+            margin-bottom: 6px;
+        }
+
+        /* Detail Produk Layout */
+        .breadcrumb {
+            font-size: 13px;
+            color: #2C3E50;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .product-detail-box {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .product-image-box {
+            width: 220px;
+            text-align: center;
+        }
+
+        .product-image-box img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border: 1px solid #BDC3C7;
+            border-radius: 6px;
+        }
+
+        .product-info {
+            flex: 1;
+        }
+
+        .product-title {
+            font-size: 18px;
+            color: #2C3E50;
+            margin-bottom: 4px;
+        }
+
+        .product-price {
+            font-size: 18px;
+            color: #27AE60;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .section-label {
+            font-size: 13px;
+            font-weight: bold;
+            color: #2C3E50;
+            margin-top: 10px;
+            margin-bottom: 4px;
+        }
+
+        .product-desc {
+            font-size: 12px;
+            color: #34495E;
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        .specs-list {
+            font-size: 12px;
+            color: #34495E;
+            padding-left: 18px;
+        }
+
+        .specs-list li {
+            margin-bottom: 3px;
+        }
+
+        .order-form-table {
+            width: 100%;
+            margin-top: 10px;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+
+        .order-form-table td {
+            padding: 6px 0;
+        }
+
+        .order-form-table select,
+        .order-form-table input[type="number"] {
+            padding: 5px 8px;
+            border: 1px solid #CCC;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        .btn-submit {
+            background-color: #27AE60;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            font-size: 13px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-submit:hover {
+            background-color: #219150;
+        }
+
+        footer {
+            background-color: #2C3E50;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="marquee-banner">
+        <marquee behavior="scroll" direction="left" scrollamount="5">
+            🐈 GRAND OPENING DU PET CARE! DISKON 20% UNTUK SEMUA PRODUK & LAYANAN GROOMING! 🐈
+        </marquee>
+    </div>
+
+    <header>
+        <h1>DU PET CARE</h1>
+        <p>"Solusi Terbaik dan Terpercaya untuk Hewan Kesayangan Anda"</p>
+    </header>
+
+    <nav>
+        <a href="index.html" class="active">Katalog Produk</a>
+        <a href="UAStentang.html">Tentang Kami</a>
+        <a href="UASkontak.html">Kontak</a>
+    </nav>
+
+    <div class="main-layout">
+        <!-- Sidebar Kiri -->
+        <aside class="sidebar">
+            <h3>LOKASI</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.033613685883!2d107.61212937499613!3d-6.886577243112416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e65080000001%3A0x6291a13e5f29910a!2sUNIKOM!5e0!3m2!1sid!2sid!4v1715260000000!5m2!1sid!2sid" width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </aside>
+
+        <!-- Konten Utama Detail Produk -->
+        <main>
+            <div class="breadcrumb">Katalog Produk &gt; Premium Cat Food Salmon &amp; Tuna</div>
+            <hr style="border: 0; border-top: 1px solid #ECF0F1; margin-bottom: 12px;">
+
+            <div class="product-detail-box">
+                <!-- Foto Produk -->
+                <div class="product-image-box">
+                    <img src="MakananKucing.jpg" alt="Premium Cat Food Salmon & Tuna">
+                </div>
+
+                <!-- Informasi & Form Produk -->
+                <div class="product-info">
+                    <h2 class="product-title">Premium Cat Food Salmon &amp; Tuna</h2>
+                    <p class="product-price">Rp 85.000</p>
+                    <hr style="border: 0; border-top: 1px solid #ECF0F1; margin: 8px 0;">
+
+                    <p class="section-label">Deskripsi Produk:</p>
+                    <p class="product-desc">
+                        WHISKAS Makanan Kucing Kering Dewasa rasa Tuna adalah makanan kucing kering lengkap dan seimbang yang diformulasikan khusus untuk kucing dewasa berusia 1 tahun ke atas. Dibuat dengan tuna asli berkualitas tinggi, setiap sajian menghadirkan cita rasa ikan favorit kucing sekaligus memenuhi 100% kebutuhan nutrisi harian secara menyeluruh.
+                        Kaya akan 23 vitamin dan mineral penting, WHISKAS Tuna mendukung kesehatan penglihatan melalui Vitamin A dan Taurin, memperkuat tulang dan gigi dengan Kalsium, Fosfor, dan Vitamin D, serta menjaga massa otot ideal berkat kandungan protein tinggi dari tuna asli.
+                    </p>
+
+                    <p class="section-label">Spesifikasi:</p>
+                    <ul class="specs-list">
+                        <li>Kategori: Makanan Kering (Kibbles)</li>
+                        <li>Berat Bersih: 1 Kg</li>
+                    </ul>
+
+                    <hr style="border: 0; border-top: 1px solid #ECF0F1; margin: 12px 0 8px 0;">
+
+                    <!-- Form Pemilihan Varian & Lanjut Beli -->
+                    <form action="UAStransaksi.html" method="get">
+                        <table class="order-form-table">
+                            <tr>
+                                <td width="25%">Pilih Varian</td>
+                                <td width="5%">:</td>
+                                <td>
+                                    <select name="varian_rasa">
+                                        <option value="Tuna">Tuna</option>
+                                        <option value="Salmon">Salmon</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Ukuran</td>
+                                <td>:</td>
+                                <td>
+                                    <label><input type="radio" name="ukuran" value="1kg" checked> 1 Kg</label> &nbsp;
+                                    <label><input type="radio" name="ukuran" value="2kg"> 2 Kg</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Jumlah</td>
+                                <td>:</td>
+                                <td>
+                                    <input type="number" name="jumlah_beli" value="1" min="1" style="width: 70px;">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="3" style="padding-top: 12px;">
+                                    <button type="submit" class="btn-submit">Lanjut ke Pembayaran</button>
+                                </td>
+                            </tr>
+                        </table>
+                    </form>
+                </div>
+            </div>
+        </main>
+
+        <!-- Sidebar Kanan -->
+        <aside class="sidebar">
+            <h3>LAYANAN KAMI</h3>
+            <ul>
+                <li>Pet Grooming</li>
+                <li>Penitipan Hewan</li>
+                <li>Klinik Vaksin</li>
+            </ul>
+            <br>
+            <div style="text-align: center;">
+                <img src="Layanan.jpg" width="140" height="110" style="border:1px solid #BDC3C7; border-radius:4px;">
+                <p style="font-size: 10px; color: #7F8C8D; margin-top:5px;">Melayani Sepenuh Hati</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        DU PET CARE &copy; 2026<br><i>Praktikum Pemrograman Web Dasar HTML</i>
+    </footer>
+</div>
+
+</body>
+</html>

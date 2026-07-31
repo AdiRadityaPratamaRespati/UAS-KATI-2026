@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UAS KATI - DU PET CARE</title>
+	
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #F4F6F9;
+            color: #333;
+        }
+
+        .container {
+            width: 1000px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .marquee-banner {
+            background-color: #2C3E50;
+            color: #E74C3C;
+            padding: 8px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        header {
+            background-color: #2C3E50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        header h1 {
+            font-size: 26px;
+            margin-bottom: 4px;
+        }
+
+        header p {
+            font-size: 12px;
+            color: #BDC3C7;
+            font-style: italic;
+        }
+
+        nav {
+            background-color: #34495E;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 6px 12px;
+            border-radius: 4px;
+        }
+
+        nav a:hover, nav a.active {
+            background-color: #F1C40F;
+            color: #2C3E50;
+        }
+
+        .main-layout {
+            display: grid;
+            grid-template-columns: 200px 1fr 200px;
+            gap: 15px;
+            padding: 15px;
+        }
+
+        .sidebar {
+            background-color: #F8F9F9;
+            padding: 12px;
+            border: 1px solid #ECF0F1;
+            border-radius: 6px;
+        }
+
+        .sidebar h3 {
+            font-size: 14px;
+            color: #2C3E50;
+            border-bottom: 2px solid #2C3E50;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+
+        .sidebar ul {
+            list-style-type: square;
+            padding-left: 20px;
+            font-size: 13px;
+        }
+
+        .sidebar ul li {
+            margin-bottom: 6px;
+        }
+
+        /* Profile Card Box */
+        .profile-card {
+            display: flex;
+            gap: 15px;
+            background-color: #EBEDEF;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .profile-photo {
+            text-align: center;
+            background-color: #ffffff;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #BDC3C7;
+            width: 170px;
+        }
+
+        .profile-photo img {
+            width: 140px;
+            height: 180px;
+            object-fit: cover;
+            border: 2px solid #2C3E50;
+            border-radius: 4px;
+        }
+
+        .profile-photo p {
+            margin-top: 8px;
+            font-size: 12px;
+            font-weight: bold;
+            color: #2C3E50;
+        }
+
+        .biodata-table {
+            flex: 1;
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+
+        .biodata-table td {
+            padding: 8px 10px;
+        }
+
+        .biodata-header {
+            background-color: #34495E;
+            color: white;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #2C3E50;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="marquee-banner">
+        <marquee behavior="scroll" direction="left" scrollamount="5">
+            🐈 GRAND OPENING DU PET CARE! DISKON 20% UNTUK SEMUA PRODUK & LAYANAN GROOMING! 🐈
+        </marquee>
+    </div>
+
+    <header>
+        <h1>DU PET CARE</h1>
+        <p>"Solusi Terbaik dan Terpercaya untuk Hewan Kesayangan Anda"</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Katalog Produk</a>
+        <a href="UAStentang.html">Tentang Kami</a>
+        <a href="UASkontak.html" class="active">Kontak</a>
+    </nav>
+
+    <div class="main-layout">
+        <aside class="sidebar">
+            <h3>LOKASI</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.033613685883!2d107.61212937499613!3d-6.886577243112416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e65080000001%3A0x6291a13e5f29910a!2sUNIKOM!5e0!3m2!1sid!2sid!4v1715260000000!5m2!1sid!2sid" width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </aside>
+
+        <main>
+            <div class="profile-card">
+                <div class="profile-photo">
+                    <img src="Adi.jpg" alt="Foto Adi Raditya">
+                    <p>Adi Raditya P. R.</p>
+                </div>
+
+                <table class="biodata-table">
+                    <tr class="biodata-header">
+                        <td colspan="3">Hubungi Kami / Biodata Pembuat</td>
+                    </tr>
+                    <tr>
+                        <td width="35%">Nama Lengkap</td>
+                        <td width="5%">:</td>
+                        <td>Adi Raditya Pratama Respati</td>
+                    </tr>
+                    <tr>
+                        <td>NIM</td>
+                        <td>:</td>
+                        <td>10525026</td>
+                    </tr>
+                    <tr>
+                        <td>Kelas</td>
+                        <td>:</td>
+                        <td>IS-1</td>
+                    </tr>
+                    <tr>
+                        <td>Program Studi</td>
+                        <td>:</td>
+                        <td>Sistem Informasi</td>
+                    </tr>
+                    <tr>
+                        <td>E-mail</td>
+                        <td>:</td>
+                        <td>adi.10525026@mahasiswa.unikom.ac.id</td>
+                    </tr>
+                </table>
+            </div>
+        </main>
+
+        <!-- Sidebar Kanan -->
+        <aside class="sidebar">
+            <h3>LAYANAN KAMI</h3>
+            <ul>
+                <li>Pet Grooming</li>
+                <li>Penitipan Hewan</li>
+                <li>Klinik Vaksin</li>
+            </ul>
+            <br>
+            <div style="text-align: center;">
+                <img src="Layanan.jpg" width="140" height="110" style="border:1px solid #BDC3C7; border-radius:4px;">
+                <p style="font-size: 10px; color: #7F8C8D; margin-top:5px;">Melayani Sepenuh Hati</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        DU PET CARE &copy; 2026<br><i>Praktikum Pemrograman Web Dasar HTML</i>
+    </footer>
+</div>
+
+</body>
+</html>

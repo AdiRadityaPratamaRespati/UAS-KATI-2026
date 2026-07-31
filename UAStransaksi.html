@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>UAS KATI - DU PET CARE</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #F4F6F9;
+            color: #333;
+        }
+
+        .container {
+            width: 1000px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .marquee-banner {
+            background-color: #2C3E50;
+            color: #E74C3C;
+            padding: 8px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        header {
+            background-color: #2C3E50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        header h1 {
+            font-size: 26px;
+            margin-bottom: 4px;
+        }
+
+        header p {
+            font-size: 12px;
+            color: #BDC3C7;
+            font-style: italic;
+        }
+
+        nav {
+            background-color: #34495E;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 6px 12px;
+            border-radius: 4px;
+        }
+
+        nav a:hover, nav a.active {
+            background-color: #F1C40F;
+            color: #2C3E50;
+        }
+
+        .main-layout {
+            display: grid;
+            grid-template-columns: 200px 1fr 200px;
+            gap: 15px;
+            padding: 15px;
+        }
+
+        .sidebar {
+            background-color: #F8F9F9;
+            padding: 12px;
+            border: 1px solid #ECF0F1;
+            border-radius: 6px;
+        }
+
+        .sidebar h3 {
+            font-size: 14px;
+            color: #2C3E50;
+            border-bottom: 2px solid #2C3E50;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+
+        .sidebar ul {
+            list-style-type: square;
+            padding-left: 20px;
+            font-size: 13px;
+        }
+
+        .form-table {
+            width: 100%;
+            background-color: #F8F9F9;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        .form-table td {
+            padding: 8px 10px;
+            font-size: 13px;
+        }
+
+        .form-header {
+            background-color: #34495E;
+            color: white;
+            font-weight: bold;
+        }
+
+        .form-table input[type="text"],
+        .form-table input[type="number"],
+        .form-table select,
+        .form-table textarea {
+            width: 100%;
+            padding: 6px;
+            border: 1px solid #CCC;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+
+        .btn {
+            background-color: #27AE60;
+            color: white;
+            padding: 8px 16px;
+            border: none;
+            border-radius: 4px;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #219150;
+        }
+
+        .btn-reset {
+            background-color: #E74C3C;
+        }
+
+        .btn-reset:hover {
+            background-color: #C0392B;
+        }
+
+        footer {
+            background-color: #2C3E50;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="marquee-banner">
+        <marquee behavior="scroll" direction="left" scrollamount="5">
+            🐈 GRAND OPENING DU PET CARE! DISKON 20% UNTUK SEMUA PRODUK & LAYANAN GROOMING! 🐈
+        </marquee>
+    </div>
+
+    <header>
+        <h1>DU PET CARE</h1>
+        <p>"Solusi Terbaik dan Terpercaya untuk Hewan Kesayangan Anda"</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Katalog Produk</a>
+        <a href="UAStentang.html">Tentang Kami</a>
+        <a href="UASkontak.html">Kontak</a>
+    </nav>
+
+    <div class="main-layout">
+        <aside class="sidebar">
+            <h3>LOKASI TOKO</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.033613685883!2d107.61212937499613!3d-6.886577243112416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e65080000001%3A0x6291a13e5f29910a!2sUNIKOM!5e0!3m2!1sid!2sid!4v1715260000000!5m2!1sid!2sid" width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </aside>
+
+        <main>
+            <h2 style="color: #2C3E50; font-size: 18px;">Formulir Pemesanan & Layanan Toko</h2>
+            <hr style="margin: 8px 0; border: 0; border-top: 1px solid #CCC;">
+
+            <form id="formPemesanan">
+                <table class="form-table">
+                    <tr class="form-header">
+                        <td colspan="2">DATA PELANGGAN</td>
+                    </tr>
+                    <tr>
+                        <td width="30%">Nama Lengkap</td>
+                        <td><input type="text" id="nama" required placeholder="Masukkan nama Anda"></td>
+                    </tr>
+                    <tr>
+                        <td>Nomor Telepon/WA</td>
+                        <td><input type="text" id="telepon" required placeholder="Contoh: 0812345678"></td>
+                    </tr>
+                    <tr>
+                        <td>Alamat Pengiriman</td>
+                        <td><textarea id="alamat" rows="3" required placeholder="Alamat lengkap rumah Anda"></textarea></td>
+                    </tr>
+
+                    <tr class="form-header">
+                        <td colspan="2">DETAIL LAYANAN & BELANJA</td>
+                    </tr>
+                    <tr>
+                        <td>Pilih Produk Utama</td>
+                        <td>
+                            <select id="produk" onchange="hitungTotal()" required>
+                                <option value="Premium Cat Food" data-harga="85000">Premium Cat Food - Rp 85.000</option>
+                                <option value="Dog Kibbles" data-harga="150000">Dog Kibbles - Rp 150.000</option>
+                                <option value="Kandang Besi L" data-harga="210000">Kandang Besi L - Rp 210.000</option>
+                                <option value="Paket Pet Grooming" data-harga="75000">Paket Pet Grooming - Rp 75.000</option>
+                                <option value="Penitipan Hewan" data-harga="50000">Penitipan Hewan / Hari - Rp 50.000</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Jumlah / Durasi</td>
+                        <td><input type="number" id="jumlah" value="1" min="1" style="width: 80px;" oninput="hitungTotal()"> Pcs / Hari</td>
+                    </tr>
+                    <tr>
+                        <td>Layanan Tambahan</td>
+                        <td>
+                            <input type="checkbox" name="fasilitas" value="Antar Jemput Peliharaan" data-harga="25000" onchange="hitungTotal()"> Antar Jemput (+Rp 25.000)<br>
+                            <input type="checkbox" name="fasilitas" value="Ekstra Parfum & Vitamin" data-harga="15000" onchange="hitungTotal()"> Ekstra Parfum (+Rp 15.000)<br>
+                            <input type="checkbox" name="fasilitas" value="Paket Snack Tambahan" data-harga="20000" onchange="hitungTotal()"> Paket Snack (+Rp 20.000)
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Metode Pembayaran</td>
+                        <td>
+                            <input type="radio" name="pembayaran" value="Transfer Bank" checked> Transfer Bank
+                            <input type="radio" name="pembayaran" value="E-Wallet"> E-Wallet
+                            <input type="radio" name="pembayaran" value="Bayar di Toko (COD)"> Bayar di Toko
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Catatan Khusus</td>
+                        <td><textarea id="catatan" rows="2" placeholder="Catatan opsional"></textarea></td>
+                    </tr>
+                    <tr style="background-color: #EAEDED;">
+                        <td><b>ESTIMASI TOTAL:</b></td>
+                        <td><b id="displayTotal" style="font-size: 16px; color: #27AE60;">Rp 85.000</b></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" style="text-align: center; padding-top: 15px;">
+                            <button type="submit" class="btn">Proses Transaksi Sekarang</button>
+                            <button type="reset" class="btn btn-reset" onclick="setTimeout(hitungTotal, 10)">Kosongkan Form</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </main>
+
+        <aside class="sidebar">
+            <h3>LAYANAN KAMI</h3>
+            <ul>
+                <li>Pet Grooming</li>
+                <li>Penitipan Hewan</li>
+                <li>Klinik Vaksin</li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        DU PET CARE &copy; 2026<br><i>Praktikum Pemrograman Web Dasar - UNIKOM</i>
+    </footer>
+</div>
+
+<script>
+  
+    function hitungTotal() {
+        const produkSelect = document.getElementById('produk');
+        const hargaProduk = parseInt(produkSelect.options[produkSelect.selectedIndex].getAttribute('data-harga') || 0);
+        const jumlah = parseInt(document.getElementById('jumlah').value) || 1;
+        
+        let totalFasilitas = 0;
+        const fasilitasCheckboxes = document.querySelectorAll('input[name="fasilitas"]:checked');
+        fasilitasCheckboxes.forEach((cb) => {
+            totalFasilitas += parseInt(cb.getAttribute('data-harga') || 0);
+        });
+
+        const totalBayar = (hargaProduk * jumlah) + totalFasilitas;
+        document.getElementById('displayTotal').innerText = "Rp " + totalBayar.toLocaleString('id-ID');
+        return totalBayar;
+    }
+
+    // Fungsi Submit dan Kirim Data Transaksi ke Halaman Invoice
+    document.getElementById('formPemesanan').addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const dataOrder = {
+            noInvoice: 'INV-DUPET-' + Math.floor(100000 + Math.random() * 900000),
+            tanggal: new Date().toLocaleDateString('id-ID', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' }),
+            nama: document.getElementById('nama').value,
+            telepon: document.getElementById('telepon').value,
+            alamat: document.getElementById('alamat').value,
+            produk: document.getElementById('produk').value,
+            jumlah: document.getElementById('jumlah').value,
+            metode: document.querySelector('input[name="pembayaran"]:checked').value,
+            catatan: document.getElementById('catatan').value || '-',
+            totalBayar: hitungTotal()
+        };
+
+        
+        localStorage.setItem('dataTransaksiDU', JSON.stringify(dataOrder));
+        
+        
+        window.location.href = 'invoice.html';
+    });
+
+    
+    window.onload = hitungTotal;
+</script>
+
+</body>
+</html>
